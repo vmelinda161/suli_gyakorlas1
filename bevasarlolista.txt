@@ -25,4 +25,7 @@ szilva
 dinnye
 ringló
 sárgadinnye
+sampon
+szappan
+tusfürdő
 szappan
