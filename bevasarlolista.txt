@@ -26,8 +26,5 @@ dinnye
 ringló
 sárgadinnye
 sampon
-<<<<<<< HEAD
 szappan
-=======
 tusfürdő
->>>>>>> 802abefe517e05878b6256d2e640e857d4bd15bc
