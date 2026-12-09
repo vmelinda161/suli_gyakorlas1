@@ -5,9 +5,8 @@ Kifli
 Majonéz
 Csoki
 Whiskak
-Kóla
 Kutya kaja
-Újság
+Kóla light
 Fanta
 Sprite
 Laptop
@@ -19,11 +18,10 @@ paprika
 paradicsom
 uborka
 hagyma
+tök
 alma
 körte
 szilva
 dinnye
-tök
 ringló
 sárgadinnye
-szotyi
